@@ -1,0 +1,39 @@
+{
+  "episodes_per_seed": 5000,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "map": [
+    "S....",
+    ".#.#.",
+    "...#.",
+    ".#...",
+    "....G"
+  ],
+  "gamma": 0.9,
+  "epsilon": 0.1,
+  "max_steps_per_episode": 200,
+  "evaluated_state_action_pairs": 80,
+  "value_iteration_iterations": 47,
+  "bellman_residual_v_inf": 2.391420395042587e-13,
+  "initial_rmse_mean": 3.62468161817115,
+  "final_rmse_mean": 1.3705930855990625,
+  "final_rmse_sd": 0.477782595570898,
+  "initial_greedy_optimal_fraction_mean": 0.25,
+  "final_greedy_optimal_fraction_mean": 0.8800000000000001,
+  "return_window_episodes": 100,
+  "first_window_return_mean": -7.274,
+  "last_window_return_mean": -0.196,
+  "first_window_goal_fraction": 0.999,
+  "last_window_goal_fraction": 1.0,
+  "min_visits_across_seeds_and_pairs": 2
+}

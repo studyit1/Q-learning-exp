@@ -1,0 +1,200 @@
+{
+  "episodes_per_seed_per_group": 5000,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "map": [
+    "S....",
+    ".#.#.",
+    "...#.",
+    ".#...",
+    "....G"
+  ],
+  "gamma": 0.9,
+  "max_steps_per_episode": 200,
+  "state_action_pairs": 80,
+  "training_window_episodes": 100,
+  "value_iteration_iterations": 47,
+  "bellman_residual_v_inf": 2.391420395042587e-13,
+  "exploration": {
+    "initial_epsilon": 0.1,
+    "group_b_final_epsilon": 0.001,
+    "group_c_constant_epsilon_episodes": 500
+  },
+  "groups": {
+    "A": {
+      "metrics": {
+        "initial_rmse": {
+          "mean": 3.62468161817115,
+          "sd": 4.440892098500626e-16
+        },
+        "final_rmse": {
+          "mean": 1.3705930855990625,
+          "sd": 0.477782595570898
+        },
+        "greedy_optimal_fraction": {
+          "mean": 0.8800000000000001,
+          "sd": 0.08426149773176357
+        },
+        "training_steps": {
+          "mean": 56768.1,
+          "sd": 799.7600202560766
+        },
+        "never_visited_pairs": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "pairs_under_10_visits": {
+          "mean": 5.6,
+          "sd": 2.615339366124404
+        },
+        "min_pair_visits": {
+          "mean": 5.1,
+          "sd": 2.2561028345356955
+        },
+        "last_window_training_goal_fraction": {
+          "mean": 1.0,
+          "sd": 0.0
+        },
+        "last_window_training_mean_return": {
+          "mean": -0.196,
+          "sd": 0.37390373092548834
+        },
+        "greedy_goal_probability": {
+          "mean": 1.0,
+          "sd": 0.0
+        },
+        "greedy_expected_steps": {
+          "mean": 10.128681197017306,
+          "sd": 0.10475479883253223
+        }
+      },
+      "mean_pairs_at_least_n_visits": {
+        "1": 80.0,
+        "5": 79.2,
+        "10": 74.4,
+        "50": 48.9,
+        "100": 42.8
+      }
+    },
+    "B": {
+      "metrics": {
+        "initial_rmse": {
+          "mean": 3.62468161817115,
+          "sd": 4.440892098500626e-16
+        },
+        "final_rmse": {
+          "mean": 1.7257132767643442,
+          "sd": 0.5003259497555997
+        },
+        "greedy_optimal_fraction": {
+          "mean": 0.8400000000000001,
+          "sd": 0.08602325267042626
+        },
+        "training_steps": {
+          "mean": 54155.2,
+          "sd": 710.6247673702345
+        },
+        "never_visited_pairs": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "pairs_under_10_visits": {
+          "mean": 8.0,
+          "sd": 2.1447610589527217
+        },
+        "min_pair_visits": {
+          "mean": 2.5,
+          "sd": 1.118033988749895
+        },
+        "last_window_training_goal_fraction": {
+          "mean": 1.0,
+          "sd": 0.0
+        },
+        "last_window_training_mean_return": {
+          "mean": 0.857,
+          "sd": 0.2962110733919311
+        },
+        "greedy_goal_probability": {
+          "mean": 1.0,
+          "sd": 0.0
+        },
+        "greedy_expected_steps": {
+          "mean": 10.171462621954138,
+          "sd": 0.11679857131553148
+        }
+      },
+      "mean_pairs_at_least_n_visits": {
+        "1": 80.0,
+        "5": 77.2,
+        "10": 72.0,
+        "50": 43.5,
+        "100": 24.2
+      }
+    },
+    "C": {
+      "metrics": {
+        "initial_rmse": {
+          "mean": 3.62468161817115,
+          "sd": 4.440892098500626e-16
+        },
+        "final_rmse": {
+          "mean": 2.344022381605343,
+          "sd": 0.3271386299691902
+        },
+        "greedy_optimal_fraction": {
+          "mean": 0.8550000000000001,
+          "sd": 0.09604686356149274
+        },
+        "training_steps": {
+          "mean": 52062.9,
+          "sd": 608.4842561644467
+        },
+        "never_visited_pairs": {
+          "mean": 0.2,
+          "sd": 0.4000000000000001
+        },
+        "pairs_under_10_visits": {
+          "mean": 18.1,
+          "sd": 2.9137604568666933
+        },
+        "min_pair_visits": {
+          "mean": 1.5,
+          "sd": 1.02469507659596
+        },
+        "last_window_training_goal_fraction": {
+          "mean": 1.0,
+          "sd": 0.0
+        },
+        "last_window_training_mean_return": {
+          "mean": 0.8490000000000002,
+          "sd": 0.22474207438750762
+        },
+        "greedy_goal_probability": {
+          "mean": 1.0,
+          "sd": 0.0
+        },
+        "greedy_expected_steps": {
+          "mean": 10.173661676672507,
+          "sd": 0.1193156063343796
+        }
+      },
+      "mean_pairs_at_least_n_visits": {
+        "1": 79.8,
+        "5": 72.6,
+        "10": 61.9,
+        "50": 22.0,
+        "100": 18.9
+      }
+    }
+  }
+}

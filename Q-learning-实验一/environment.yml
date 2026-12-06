@@ -1,0 +1,7 @@
+name: qlearning-exp1
+channels:
+  - defaults
+dependencies:
+  - python=3.11.15
+  - numpy=2.2.5
+  - matplotlib=3.10.9
